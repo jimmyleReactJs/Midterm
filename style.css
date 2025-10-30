@@ -1,0 +1,415 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+  }
+  
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  /* Header */
+  .header {
+    background: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+  
+  .nav {
+    display: flex;
+    gap: 32px;
+  }
+  
+  .nav a {
+    text-decoration: none;
+    color: #666;
+    font-size: 16px;
+    transition: color 0.3s;
+  }
+  
+  .nav a:hover {
+    color: #1a1a1a;
+  }
+  
+  .mobile-menu-btn {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+  }
+  
+  .mobile-menu-btn span {
+    width: 24px;
+    height: 2px;
+    background: #333;
+    transition: all 0.3s;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: linear-gradient(135deg, #dae8f5 0%, #c5d9ed 100%);
+    padding: 80px 0;
+    margin-bottom: 40px;
+  }
+  
+  .hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+  }
+  
+  .hero-text {
+    flex: 1;
+  }
+  
+  .hero-title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 16px;
+    color: #1a1a1a;
+  }
+  
+  .hero-quote {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 32px;
+  }
+  
+  .hero-buttons {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  
+  .btn {
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+  
+  .btn-primary {
+    background: #2563eb;
+    color: white;
+  }
+  
+  .btn-primary:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+  }
+  
+  .btn-secondary {
+    background: white;
+    color: #333;
+    border: 2px solid #e5e5e5;
+  }
+  
+  .btn-secondary:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+  }
+  
+  .hero-image {
+    flex-shrink: 0;
+  }
+  
+  .hero-image img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Card Styles */
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin-bottom: 24px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #1a1a1a;
+  }
+  
+  /* Content Grid */
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  
+  /* About Section */
+  .about-list {
+    list-style: none;
+  }
+  
+  .about-list li {
+    padding: 12px 0;
+    padding-left: 24px;
+    position: relative;
+    color: #555;
+  }
+  
+  .about-list li::before {
+    content: "●";
+    position: absolute;
+    left: 0;
+    color: #2563eb;
+    font-size: 20px;
+  }
+  
+  /* Publications Section */
+  .publications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .publication-item {
+    background: linear-gradient(135deg, #e9d5ff 0%, #ddd6fe 100%);
+    padding: 20px 24px;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+  }
+  
+  .publication-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+  }
+  
+  .publication-year {
+    font-weight: 700;
+    color: #6b21a8;
+    margin-right: 8px;
+  }
+  
+  .publication-title {
+    color: #4c1d95;
+  }
+  
+  .loading {
+    text-align: center;
+    padding: 40px;
+    color: #999;
+  }
+  
+  .error {
+    text-align: center;
+    padding: 40px;
+    color: #dc2626;
+  }
+  
+  /* Hobbies Section */
+  .hobbies-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  
+  .hobby-item {
+    background: linear-gradient(135deg, #d1f4e0 0%, #c6f6d5 100%);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+    color: #065f46;
+    transition: transform 0.3s;
+  }
+  
+  .hobby-item:hover {
+    transform: translateY(-4px);
+  }
+  
+  /* Bottom Grid */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 24px;
+  }
+  
+  /* Gallery Section */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  
+  .gallery-item {
+    aspect-ratio: 1;
+    background: #f3f4f6;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #9ca3af;
+    font-size: 14px;
+    border: 2px dashed #d1d5db;
+  }
+  
+  /* Blog Section */
+  .blog-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #1a1a1a;
+  }
+  
+  .blog-excerpt {
+    color: #666;
+    line-height: 1.7;
+  }
+  
+  /* Footer */
+  .footer {
+    background: white;
+    padding: 24px 0;
+    margin-top: 40px;
+    border-top: 1px solid #e5e5e5;
+  }
+  
+  .footer p {
+    text-align: center;
+    color: #666;
+    font-size: 14px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .content-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .bottom-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .nav {
+      display: none;
+    }
+  
+    .mobile-menu-btn {
+      display: flex;
+    }
+  
+    .hero-content {
+      flex-direction: column;
+      text-align: center;
+      gap: 40px;
+    }
+  
+    .hero-title {
+      font-size: 36px;
+    }
+  
+    .hero-image img {
+      width: 280px;
+      height: 280px;
+    }
+  
+    .hero-buttons {
+      justify-content: center;
+    }
+  
+    .card {
+      padding: 24px;
+    }
+  
+    .section-title {
+      font-size: 24px;
+    }
+  
+    .hobbies-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .gallery-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .hero {
+      padding: 40px 0;
+    }
+  
+    .hero-title {
+      font-size: 28px;
+    }
+  
+    .hero-quote {
+      font-size: 16px;
+    }
+  
+    .hero-image img {
+      width: 240px;
+      height: 240px;
+    }
+  
+    .btn {
+      padding: 12px 24px;
+      font-size: 14px;
+      width: 100%;
+      text-align: center;
+    }
+  
+    .hero-buttons {
+      flex-direction: column;
+      width: 100%;
+    }
+  
+    .card {
+      padding: 20px;
+    }
+  
+    .section-title {
+      font-size: 20px;
+    }
+  
+    .gallery-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  

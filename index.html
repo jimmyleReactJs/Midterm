@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albert Einstein - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <h1 class="logo">Albert Einstein</h1>
+                <nav class="nav">
+                    <a href="#about">About</a>
+                    <a href="#publications">Publications</a>
+                    <a href="#hobbies">Hobbies</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#blog">Blog</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-title">Hello, I'm Albert.<br>Physicist • Teacher • Human</h2>
+                    <p class="hero-quote">"I love the image with my tongue out—please showcase it!"</p>
+                    <div class="hero-buttons">
+                        <a href="#blog" class="btn btn-primary">Read My Blog</a>
+                        <a href="#publications" class="btn btn-secondary">View Papers</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- Using a more reliable Einstein tongue-out image -->
+                    <img src="tonge-out.png" 
+                         alt="Albert Einstein with tongue out"
+                         >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <div class="content-grid">
+                <!-- About Section -->
+                <section id="about" class="card about-section">
+                    <h3 class="section-title">About / Good Things</h3>
+                    <ul class="about-list">
+                        <li>Developed the theory of relativity; transformed physics.</li>
+                        <li>Nobel Prize in Physics (1921).</li>
+                        <li>Advocated for civil rights and humanitarian causes.</li>
+                        <li>Iconic communicator of complex ideas.</li>
+                    </ul>
+                </section>
+
+                <!-- Publications Section -->
+                <section id="publications" class="card publications-section">
+                    <h3 class="section-title">Selected Publications</h3>
+                    <div id="publications-list" class="publications-list">
+                        <div class="loading">Loading publications...</div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Hobbies Section -->
+            <section id="hobbies" class="card hobbies-section">
+                <h3 class="section-title">Hobbies</h3>
+                <div class="hobbies-grid">
+                    <div class="hobby-item">Violin (Mozart & Bach)</div>
+                    <div class="hobby-item">Sailing</div>
+                    <div class="hobby-item">Long Walks</div>
+                    <div class="hobby-item">Thought Experiments</div>
+                </div>
+            </section>
+
+            <!-- Gallery and Blog Grid -->
+            <div class="bottom-grid">
+                <!-- Image Gallery Section -->
+                <section id="gallery" class="card gallery-section">
+                    <h3 class="section-title">Image Gallery</h3>
+                    <div class="gallery-grid">
+                        <div class="gallery-item">Image</div>
+                        <div class="gallery-item">Image</div>
+                        <div class="gallery-item">Image</div>
+                        <div class="gallery-item">Image</div>
+                        <div class="gallery-item">Image</div>
+                        <div class="gallery-item">Image</div>
+                    </div>
+                </section>
+
+                <!-- Blog Section -->
+                <section id="blog" class="card blog-section">
+                    <h3 class="section-title">Latest Blog Post</h3>
+                    <h4 class="blog-title">On Curiosity and Simplicity</h4>
+                    <p class="blog-excerpt">A short reflection on how asking good questions leads to beautiful answers.</p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© Albert Einstein • Built with love and physics</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
